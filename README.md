@@ -2,22 +2,19 @@
 
 <p align="center">
   <b>John Hero S. Sapio</b> · he/him<br>
-  Computer Science student @ Mindanao State University – Main Campus, Marawi City 🇵🇭
+  Information Technology student @ Mindanao State University – Main Campus, Marawi City 🇵🇭
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jhsapio&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
----
 
-### 🔥 Commit Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jhsapio&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
-> Yung 🔥 sa gitna ay ang current streak ko, ilang days na akong sunod-sunod na nagko-commit/contribute.
 
 ### 📊 GitHub Stats
 
@@ -42,8 +39,8 @@
 
 ### 🌱 Currently
 
-- 🎓 Studying Computer Science at MSU Marawi
-- 💻 Building my capstone project with my partner
+- 🎓 Studying Information Technology at MSU Main Marawi
+- 💻 Building my capstone project this semester
 - 🚀 Still learning, still trying — one commit at a time
 
 ---
