@@ -47,11 +47,11 @@ hero@msu:~$ cat how-i-work.txt
 ### 📈 Activity Trend
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jhsapio&bg_color=0D1117&color=E8B923&line=8B0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&title_color=E8B923&custom_title=Contributions%20per%20day" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jhsapio&bg_color=0D1117&color=38BDF8&line=F472B6&point=FFFFFF&area=true&area_color=F472B6&hide_border=true&title_color=38BDF8&custom_title=Contributions%20per%20day" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jhsapio&background=0D1117&ring=E8B923&fire=B22222&currStreakNum=FFFFFF&sideNums=E8B923&currStreakLabel=E8B923&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=jhsapio&background=0D1117&ring=38BDF8&fire=F472B6&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" />
 </p>
 
 ```console
