@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=E8B923&center=true&vCenter=true&width=600&lines=hero%40msu%3A~%24+whoami;John+Hero+Sapio;Web+Developer+%C2%B7+Vue+%2B+Firebase" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&lines=hero%40msu%3A~%24+whoami;John+Hero+Sapio;Web+Developer+%C2%B7+Vue+%2B+Firebase" />
 </p>
 
 ```console
@@ -60,6 +60,6 @@ open to junior web developer roles and internships
 ```
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jhsapio&color=8B0000&style=flat-square&label=visitors" />
-  <a href="https://github.com/jhsapio?tab=repositories"><img src="https://img.shields.io/badge/browse_my_repos-0D1117?style=flat-square&logo=github&logoColor=E8B923" /></a>
+  <img src="https://komarev.com/ghpvc/?username=jhsapio&color=38BDF8&style=flat-square&label=visitors" />
+  <a href="https://github.com/jhsapio?tab=repositories"><img src="https://img.shields.io/badge/browse_my_repos-0D1117?style=flat-square&logo=github&logoColor=38BDF8" /></a>
 </p>
