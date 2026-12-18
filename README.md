@@ -47,7 +47,7 @@ hero@msu:~$ cat how-i-work.txt
 ### 📈 Activity Trend
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jhsapio&bg_color=0D1117&color=38BDF8&line=F472B6&point=FFFFFF&area=true&area_color=F472B6&hide_border=true&title_color=38BDF8&custom_title=Contributions%20per%20day" />
+  <img width="100%" src="https://raw.githubusercontent.com/jhsapio/jhsapio/output/snake-dark.svg" />
 </p>
 
 <p align="center">
