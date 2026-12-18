@@ -51,7 +51,7 @@ hero@msu:~$ cat how-i-work.txt
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jhsapio&background=0D1117&ring=38BDF8&fire=F472B6&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=jhsapio&timezone=Asia/Manila&background=0D1117&ring=38BDF8&fire=F472B6&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" />
 </p>
 
 ```console
