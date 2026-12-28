@@ -64,4 +64,3 @@ open to junior web developer roles and internships
   <a href="https://github.com/jhsapio?tab=repositories"><img src="https://img.shields.io/badge/browse_my_repos-0D1117?style=flat-square&logo=github&logoColor=38BDF8" /></a>
 </p>
 
-<img width="956" height="506" alt="image" src="https://github.com/user-attachments/assets/384a428c-ccab-4dd4-8dd0-5b09b799d975" />
