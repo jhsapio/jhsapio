@@ -4,7 +4,7 @@
 
 ```console
 hero@msu:~$ whoami
-John Hero Sapio · 22 · BS Information Technology, major in Database Systems
+John Hero S. Sapio · 22 · BS Information Technology, major in Database Systems
 MSU Main Campus
 
 hero@msu:~$ cat focus.txt
